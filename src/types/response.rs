@@ -10,7 +10,7 @@ use serde::de::Deserializer;
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use serde_repr::*;
-use serde_with::serde_as;
+use serde_with::{serde_as, skip_serializing_none};
 
 #[derive(Deserialize, Serialize, Debug)]
 pub struct RpcResponse<T: RpcResponseArgument> {
@@ -217,6 +217,7 @@ pub enum ErrorType {
 }
 
 #[serde_as]
+#[skip_serializing_none]
 #[derive(Deserialize, Serialize, Default, Debug, Clone)]
 #[serde(rename_all = "camelCase")]
 pub struct Torrent {
