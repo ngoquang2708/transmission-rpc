@@ -512,9 +512,17 @@ pub struct SessionSetArgs {
     pub script_torrent_done_seeding_filename: Option<String>,
     pub seed_queue_enabled: Option<bool>,
     pub seed_queue_size: Option<i32>,
-    #[serde(rename = "seedRatioLimit")]
+    #[serde(
+        rename = "seedRatioLimit",
+        alias = "seed_ratio_limit",
+        alias = "seed-ratio-limit"
+    )]
     pub seed_ratio_limit: Option<f32>,
-    #[serde(rename = "seedRatioLimited")]
+    #[serde(
+        rename = "seedRatioLimited",
+        alias = "seed_ratio_limited",
+        alias = "seed-ratio-limited"
+    )]
     pub seed_ratio_limited: Option<bool>,
     pub speed_limit_down_enabled: Option<bool>,
     pub speed_limit_down: Option<i32>,
