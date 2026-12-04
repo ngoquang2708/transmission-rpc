@@ -87,7 +87,7 @@ pub struct SessionGet {
     pub peer_limit_global: i32,
     #[serde(default)]
     pub peer_limit_per_torrent: i32,
-    pub peer_port: i32,
+    pub peer_port: u16,
     #[serde(default)]
     pub peer_port_random_on_start: bool,
     #[serde(default)]

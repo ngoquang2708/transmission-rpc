@@ -498,7 +498,7 @@ pub struct SessionSetArgs {
     pub peer_limit_global: Option<i32>,
     pub peer_limit_per_torrent: Option<i32>,
     pub peer_port_random_on_start: Option<bool>,
-    pub peer_port: Option<i32>,
+    pub peer_port: Option<u16>,
     pub pex_enabled: Option<bool>,
     pub port_forwarding_enabled: Option<bool>,
     pub queue_stalled_enabled: Option<bool>,
